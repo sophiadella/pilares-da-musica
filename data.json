@@ -1,0 +1,82 @@
+[
+{ 
+    "nome":"Stevie Wonder", 
+    "descricao": "Um dos maiores ícones da música soul e pop, conhecido por sua genialidade musical como cantor, compositor e multi-instrumentista. Seu maior sucesso é a canção 'Superstition'." ,
+    "ano":1961,
+    "link": "https://pt.wikipedia.org/wiki/Stevie_Wonder",
+    "gravadora": "Motown",
+    "audioSrc": "midia/Superstition (720p_25fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"The Beatles", 
+    "descricao": "Uma das bandas mais influentes de todos os tempos, que revolucionou a música pop e o rock. Um de seus maiores sucessos é 'Hey Jude'." ,
+    "ano":1960,
+    "link": "https://pt.wikipedia.org/wiki/The_Beatles",
+    "gravadora": "Apple Records",
+    "audioSrc": "midia/Hey Jude (Remastered 2015) (1080p_25fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Michael Jackson",
+    "descricao": "O 'Rei do Pop', que redefiniu o videoclipe e a performance ao vivo com seu talento inigualável. Seu álbum 'Thriller' é o mais vendido da história, com o sucesso 'Billie Jean'.",
+    "ano": 1964,
+    "link": "https://pt.wikipedia.org/wiki/Michael_Jackson",
+    "gravadora": "Epic",
+    "audioSrc": "midia/Billie Jean (1080p_25fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Queen",
+    "descricao": "Banda britânica de rock que se destacou pela sua diversidade musical e performances energéticas, liderada por Freddie Mercury. Seu maior sucesso é 'Bohemian Rhapsody'.",
+    "ano": 1970,
+    "link": "https://pt.wikipedia.org/wiki/Queen",
+    "gravadora": "EMI",
+    "audioSrc": "midia/Queen – Bohemian Rhapsody (Lyrics) (1440p_25fps_AV1-128kbit_AAC).mp4"
+},
+{
+    "nome":"Aretha Franklin",
+    "descricao": "Conhecida como a 'Rainha do Soul', sua voz poderosa a tornou um ícone dos direitos civis. Seu maior sucesso é a canção 'Respect'.",
+    "ano": 1956,
+    "link": "https://pt.wikipedia.org/wiki/Aretha_Franklin",
+    "gravadora": "Atlantic",
+    "audioSrc": "midia/Aretha Franklin - Respect (Official Lyric Video) (1080p_30fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Bob Dylan",
+    "descricao": "Uma das figuras mais importantes da música, cujas letras poéticas influenciaram gerações. Seu maior sucesso é 'Like a Rolling Stone'.",
+    "ano": 1961,
+    "link": "https://pt.wikipedia.org/wiki/Bob_Dylan",
+    "gravadora": "Columbia",
+    "audioSrc": "midia/Bob Dylan - Like a Rolling Stone (Official Audio) (1080p_24fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Elvis Presley",
+    "descricao": "O 'Rei do Rock and Roll', um ícone cultural que popularizou o rock em escala mundial. Um de seus maiores sucessos é 'Jailhouse Rock'.",
+    "ano": 1954,
+    "link": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+    "gravadora": "RCA",
+    "audioSrc": "midia/Elvis Presley - Jailhouse Rock (Official Audio) (1080p_25fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Jimi Hendrix",
+    "descricao": "Considerado o maior guitarrista da história do rock, expandiu as possibilidades do instrumento com sua técnica inovadora. Seu maior sucesso é 'Purple Haze'.",
+    "ano": 1966,
+    "link": "https://pt.wikipedia.org/wiki/Jimi_Hendrix",
+    "gravadora": "Reprise Records",
+    "audioSrc": "midia/The Jimi Hendrix Experience - Purple Haze (Official Audio) (1080p_24fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Nina Simone",
+    "descricao": "Cantora e pianista conhecida por sua voz expressiva e ativismo pelos direitos civis. Seu maior sucesso é a canção 'Feeling Good'.",
+    "ano": 1954,
+    "link": "https://pt.wikipedia.org/wiki/Nina_Simone",
+    "gravadora": "Philips",
+    "audioSrc": "midia/Nina Simone - Feeling Good (Official Video) (1080p_24fps_H264-128kbit_AAC).mp4"
+},
+{
+    "nome":"Led Zeppelin",
+    "descricao": "Pioneiros do hard rock e do heavy metal, conhecidos por seus riffs de guitarra marcantes. Seu maior sucesso é 'Stairway to Heaven'.",
+    "ano": 1968,
+    "link": "https://pt.wikipedia.org/wiki/Led_Zeppelin",
+    "gravadora": "Atlantic",
+    "audioSrc": "midia/Led Zeppelin - Stairway To Heaven (Official Audio) (1080p_24fps_H264-128kbit_AAC).mp4"
+}
+]
